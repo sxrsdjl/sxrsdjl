@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="sxrsdjl — 门面已就位，内容慢慢来">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1E19"/>
+      <stop offset="0.55" stop-color="#0E2A23"/>
+      <stop offset="1" stop-color="#06120F"/>
+    </linearGradient>
+    <radialGradient id="glowMint" cx="0.86" cy="0.08" r="0.65">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#34D399" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowWarm" cx="0.02" cy="1" r="0.55">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#BFF3E4"/>
+    </linearGradient>
+    <linearGradient id="potGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9A97D"/>
+      <stop offset="1" stop-color="#C17348"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FDE68A" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FDE68A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#glowMint)"/>
+  <rect width="1280" height="400" fill="url(#glowWarm)"/>
+  <rect width="1280" height="400" fill="url(#dots)"/>
+
+  <!-- left: status line -->
+  <g font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace">
+    <circle cx="98" cy="94" r="10" fill="#34D399" fill-opacity="0.12"/>
+    <circle cx="98" cy="94" r="4.5" fill="#34D399"/>
+    <text x="120" y="100" font-size="16.5" letter-spacing="3.2" fill="#7FD8BE">EST. 2021  ·  PORCH LIGHT ON</text>
+  </g>
+
+  <!-- left: wordmark -->
+  <text x="82" y="238" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,'Noto Sans',sans-serif" font-size="138" font-weight="800" letter-spacing="-4" fill="url(#nameGrad)">sxrsdjl</text>
+  <rect x="86" y="262" width="96" height="6" rx="3" fill="#34D399"/>
+
+  <!-- left: tagline -->
+  <text x="86" y="322" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Source Han Sans SC',sans-serif" font-size="34" font-weight="500" letter-spacing="1" fill="#DDF3EB">门面已就位，内容慢慢来。</text>
+
+  <!-- right: framed illustration -->
+  <g>
+    <rect x="892" y="56" width="304" height="288" rx="30" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+    <!-- sun -->
+    <circle cx="1118" cy="112" r="58" fill="url(#sunHalo)"/>
+    <circle cx="1118" cy="112" r="18" fill="#FDE68A"/>
+
+    <!-- floor -->
+    <line x1="922" y1="286" x2="1166" y2="286" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+    <ellipse cx="1030" cy="288" rx="46" ry="4" fill="#000000" fill-opacity="0.22"/>
+
+    <!-- pot -->
+    <rect x="996" y="240" width="68" height="11" rx="5.5" fill="#E9B58C"/>
+    <path d="M1002 251 H1058 L1068 281 Q1068 286 1062 286 H998 Q992 286 992 281 Z" fill="url(#potGrad)"/>
+
+    <!-- stem -->
+    <path d="M1030 240 C1030 215 1026 192 1030 166" fill="none" stroke="#5EEAD4" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- leaves -->
+    <path d="M1030 208 C1046 204 1060 192 1064 174 C1048 176 1034 188 1030 208 Z" fill="#34D399"/>
+    <path d="M1030 190 C1015 187 1002 176 998 159 C1014 161 1026 173 1030 190 Z" fill="#10B981"/>
+    <path d="M1030 168 C1036 152 1048 142 1060 142 C1055 157 1044 167 1030 168 Z" fill="#6EE7B7"/>
+
+    <!-- sparkles -->
+    <path d="M944 107 Q945.2 115.8 954 117 Q945.2 118.2 944 127 Q942.8 118.2 934 117 Q942.8 115.8 944 107 Z" fill="#6EE7B7" fill-opacity="0.85"/>
+    <path d="M1160 220 Q1160.9 227 1168 228 Q1160.9 229 1160 236 Q1159.1 229 1152 228 Q1159.1 227 1160 220 Z" fill="#FDE68A" fill-opacity="0.8"/>
+
+    <!-- labels -->
+    <text x="922" y="93" font-family="'SF Mono', 'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace" font-size="14.5" letter-spacing="2.4" fill="#6F978A">NO. 001</text>
+    <text x="1168" y="327" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="2" fill="#6F978A">STILL GROWING</text>
+  </g>
+</svg>
